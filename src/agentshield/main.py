@@ -24,6 +24,8 @@ from agentshield.core.logging import configure_logging
 from agentshield.core.middleware import install_middleware
 from agentshield.db.session import Database
 
+import utils.transport
+import utils.session
 logger = logging.getLogger("agentshield")
 
 DatabaseFactory = Callable[[Settings], Database]
